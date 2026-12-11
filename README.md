@@ -1,6 +1,6 @@
 
 Mission 04: Single-Byte XOR Cryptanalysis and Decryption Tool
-#Project Overview
+## *Project Overview* ##
 
 This project focuses on analyzing and decrypting ciphertext encrypted using single-byte XOR encryption.
 
@@ -8,7 +8,7 @@ The objective is to recover the original plaintext from an intercepted hexadecim
 
 The challenge demonstrates fundamental cryptographic concepts, XOR operations, brute-force key discovery, and practical Python programming.
 
-#Objectives
+## *Objectives* ##
 
 -Analyze an intercepted hexadecimal ciphertext.
 -Identify the missing single-byte XOR encryption key.
@@ -17,13 +17,13 @@ The challenge demonstrates fundamental cryptographic concepts, XOR operations, b
 -Develop a reusable Python XOR decryption program.
 -Test the program using multiple keys and ciphertexts.
 
-#Tools and Technologies
+## *Tools and Technologies* ##
 
 Tool	Purpose
 Python 3	Implementing the XOR decryption tool
 CyberChef	Performing XOR brute-force analysis
 
-#Understanding Single-Byte XOR Encryption
+## *Understanding Single-Byte XOR Encryption* ##
 
 XOR (Exclusive OR) is a bitwise logical operation that compares two binary values.
 
@@ -32,8 +32,8 @@ The XOR operation follows these rules:
 InputA	InputB	Output
 0	        0        0
 0       	1      	 1
-1	        0	       1
-1	        1	       0
+1	        0	     1
+1	        1	     0
 
 XOR encryption uses the same key to encrypt and decrypt data.
 
@@ -45,12 +45,11 @@ Decryption:
 
 Plaintext = Ciphertext XOR Key
 
-#Challenge Analysis and Key Recovery
+## *Challenge Analysis and Key Recovery* ##
 Provided Ciphertext
 
 The intercepted message was supplied in hexadecimal format:
 
-text
 **4b595e5f6f695152455875444f4f4e59754b75414f5357**
 
 
@@ -80,7 +79,7 @@ Recovered Flag
 text
 **astuEC{xor_needs_a_key}**
 
-#Python XOR Decryption Tool
+## *Python XOR Decryption Tool* ##
 
 In addition to recovering the challenge flag, a reusable Python program was developed.
 
@@ -185,7 +184,7 @@ XOR-Mission-04/
     └── Evidence of analysis, implementation,
         testing, and successful execution.
 
-#Conclusion
+## *Conclusion* ##
 
 This project successfully demonstrates the analysis and decryption of a message protected using single-byte XOR encryption.
 
@@ -195,7 +194,7 @@ A reusable Python decryption tool was also developed and tested with multiple ke
 
 The assignment provided practical experience in basic cryptanalysis, Python programming, and version control.
 
-11. Repository Information
+## *Repository Information* ##
 
 Project: Mission 04 - Single-Byte XOR Cryptanalysis
 
@@ -204,4 +203,4 @@ Author: Kalkidan Zemene
 GitHub Repository: 
 https://github.com/lak-arch/XOR-assignment.git
 
-Recovered Flag: astuEC{xor_needs_a_key}
+Recovered Flag: **astuEC{xor_needs_a_key}**
